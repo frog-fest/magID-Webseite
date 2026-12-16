@@ -1,3 +1,6 @@
+0.2.2 – 2026-12-16
+* Datenschutzerklärung (magID 1.95): Beim Teilen gehen auf Wunsch alle Produktbilder mit (bisher nur die Hauptbilder), samt Zeitpunkt ihrer letzten Änderung; „Kombinationen“ heißen „Sets“ (magID 1.94.8). Stand 16. Dezember 2026.
+
 0.2.1 – 2026-12-14
 * Datenschutzerklärung: „Aktionen suchen“ ergänzt (Abschnitt 6 und Empfänger): Der vorgeschlagene, änderbare Suchbegriff aus Marke und Produktname geht erst beim Antippen an Preisrunter bzw. marktguru, geöffnet im Browser; keine weiteren Daten; abschaltbar. Stand 14. Dezember 2026.
 

@@ -1,3 +1,7 @@
+0.2.3 – 2026-12-19
+* Nutzungsbedingungen, Abschnitt 8 (jetzt „Kostenlose Testphase und spätere Kosten“, Anker #premium bleibt): Testversion, derzeit kostenlos; neben Premium-Funktionen kann auch die gesamte App später kostenpflichtig werden, kein Anspruch auf dauerhaft kostenlose Nutzung. Stand 19. Dezember 2026.
+* Nutzungsbedingungen, Abschnitt „Verfügbarkeit und Änderungen“: Bestehende Funktionen können jederzeit geändert, eingeschränkt oder wieder entfernt werden; kein Anspruch darauf, dass alles so bleibt.
+
 0.2.2 – 2026-12-16
 * Datenschutzerklärung (magID 1.95): Beim Teilen gehen auf Wunsch alle Produktbilder mit (bisher nur die Hauptbilder), samt Zeitpunkt ihrer letzten Änderung; „Kombinationen“ heißen „Sets“ (magID 1.94.8). Stand 16. Dezember 2026.
 

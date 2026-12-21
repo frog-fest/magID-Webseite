@@ -14,4 +14,5 @@
 - Dies ist eine statische Website. Die Flutter-/App-Buildregeln der gemeinsamen Datei gelten hier nicht; keine `pubspec.yaml` oder Flutter-Tests anlegen.
 - Bestehende HTML-/CSS-Struktur, Navigation, responsive Darstellung und relative Links erhalten. Kein Framework oder Buildsystem ohne Auftrag einführen.
 - Impressum, Datenschutz, Nutzungsbedingungen und Kontaktdaten nicht nebenbei inhaltlich ändern. Nur beauftragte Inhalte bearbeiten; keine Veröffentlichung ohne Auftrag.
+- **Kommentare im Code:** Hilfreiche Kommentare, die das Warum, fachliche Zusammenhänge, nicht offensichtliche Entscheidungen, Randfälle oder wichtige Erkenntnisse festhalten, sind ausdrücklich erwünscht (ruhig großzügiger an nicht selbsterklärenden Stellen). Keine dekorativen Kommentarblöcke und kein bloßes Nacherzählen offensichtlicher Codezeilen.
 - Nur passende Prüfungen für geänderte Inhalte, Links und Darstellung ausführen. Bei reinen Regel-/Versionsänderungen Dokumente und Versionskonsistenz prüfen. Tatsächlichen Prüfstatus nennen.
